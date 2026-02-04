@@ -1,0 +1,15 @@
+{
+  "all": {
+    "sourceCodeDir": "app/frontend",
+    "watchAdditionalPaths": []
+  },
+  "development": {
+    "autoBuild": true
+  },
+  "test": {
+    "autoBuild": true
+  },
+  "production": {
+    "autoBuild": true
+  }
+}
